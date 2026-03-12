@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom small rules */
+
+
+.mas-vendido {
+  color: #1E40AF;
+  text-align: center;
+  background-color: rgb(211, 211, 211);
+}
+
+.Navbar {
+  background-color: #000000;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.Links-Nav {
+  background-color: rgb(255, 0, 0);
+  width: 100%;
+}
+
+.Links {
+  color: #FFFFFF;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.Cart-Icon {
+  filter: invert(1);
+}
+
+.Top-Nav-Bar {
+  background-color: #3a3a3a;
+  color: #ffffff;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 30px;
+}
+
+.Offers-Top-Bar {
+  display: inline-block;
+  animation: slideText 30s linear infinite;
+  white-space: nowrap;
+}
+
+@keyframes slideText {
+  0% {
+    transform: translateX(100%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.name-usuario {
+  color: #FFFFFF;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.profile-link,
+.profile-link:hover,
+.profile-link:focus,
+.profile-link:active,
+.profile-link:visited {
+  text-decoration: none;
+  border-bottom: none;
+  outline: none;
+  box-shadow: none;
+  color: inherit;
+}
